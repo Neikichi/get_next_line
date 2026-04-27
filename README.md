@@ -9,7 +9,7 @@ A C function that reads a single line from a file descriptor each time it is cal
 ## 📁 Project Structure
 
 ```
-m1/get_next_line/
+get_next_line/
 ├── get_next_line.h              # Prototypes + BUFFER_SIZE macro
 ├── get_next_line.c              # Mandatory: single fd implementation
 ├── get_next_line_utils.c        # Helper string functions
